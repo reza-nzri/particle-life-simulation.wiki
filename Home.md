@@ -7,6 +7,7 @@ Welcome to the particle-life-simulation wiki!
 **Tickets erstellen:**
 
 * Jedes Ticket ist ein Ziel aus dem PDF Dokument je nach Milestone
+* Falls notwendig können Untertickets erstellt werden aber IMMER mit Referenz auf das Ursprungsticket
 * Anforderungen müssen mit der Seitenzahl aus der PDF referenziert werden
 * Abschlussticket pro Milestone
 
