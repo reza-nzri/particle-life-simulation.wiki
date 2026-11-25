@@ -20,7 +20,7 @@ Welcome to the particle-life-simulation wiki!
 
 man kann sich selber ein Ticket zum reviewn nehmen und dann das Ticket bzw. Pull Request reviewn und anschließend nach Done schieben (+ sich selber als Reviewer im Pull request eintragen) -> Pull Request reviewn und Ticekt reviewn immer zusammen
 
-Ablauf der Ticketbearbeitung
+**Ablauf der Ticketbearbeitung**
 1. Implementierung
 1. Person A nimmt sich ein Ticket, weist es sich zu und verschiebt es in In Progress.
 2. Person A implementiert die Anforderungen.
