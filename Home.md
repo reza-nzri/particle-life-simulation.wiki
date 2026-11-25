@@ -1,26 +1,23 @@
 Welcome to the particle-life-simulation wiki!
 
-Wie wir arbeiten:
+**Wie wir arbeiten:**
 
-Anforderung: Alle können Tickets nachvollziehen mit so wenig Fragen wie möglich
+**Anforderung**: Alle können Tickets nachvollziehen mit so wenig Fragen wie möglich
 
-Tickets erstellen:
+**Tickets erstellen:**
 
-Jedes Ticket ist ein Ziel aus dem PDF Dokument
+* Jedes Ticket ist ein Ziel aus dem PDF Dokument je nach Milestone
+* Anforderungen müssen mit der Seitenzahl aus der PDF referenziert werden
+* Abschlussticket pro Milestone
 
-Anforderungen müssen mit der Seitenzahl aus der PDF 
-referenziert werden
 
+**Ticket beenden: **
 
-Ticket beenden: 
+Änderungen etc. als Kommentar ins Ticket schreiben und in review schieben und sich selber entfernen
 
-Änderungen etc. als Kommentar ins Ticket schreiben und in 
+**Ticket review: **
 
-review schieben und sich selber entfernen
-
-Ticket review: 
-
-man kann sich selber ein Ticket zu reviewn nehmen 
+man kann sich selber ein Ticket zum reviewn nehmen 
 
 
 
