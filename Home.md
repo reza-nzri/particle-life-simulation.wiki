@@ -12,11 +12,11 @@ Welcome to the particle-life-simulation wiki!
 * Abschlussticket pro Milestone
 
 
-**Ticket beenden: **
+**Ticket beenden:**
 
 Änderungen etc. als Kommentar ins Ticket schreiben und in review schieben und sich selber entfernen
 
-**Ticket review: **
+**Ticket review:**
 
 man kann sich selber ein Ticket zum reviewn nehmen 
 
