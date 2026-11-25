@@ -18,7 +18,7 @@ Welcome to the particle-life-simulation wiki!
 
 **Ticket review:**
 
-man kann sich selber ein Ticket zum reviewn nehmen 
+man kann sich selber ein Ticket zum reviewn nehmen und dann das Ticket bzw. Pull Request reviewn und anschließend nach Done schieben (+ sich selber als Reviewer im Pull request eintragen)
 
 
 
