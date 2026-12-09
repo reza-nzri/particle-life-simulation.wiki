@@ -11,8 +11,6 @@
 - Anforderungen müssen mit der Seitenzahl aus der PDF referenziert werden
 - Abschlussticket pro Milestone
 
----
-
 ## Ablauf der Ticketbearbeitung
 
 ### 1. Implementierung
